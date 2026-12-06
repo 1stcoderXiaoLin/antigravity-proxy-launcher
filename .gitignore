@@ -1,0 +1,5 @@
+# 编译产物通过 GitHub Release 分发，仓库保留可重建的源文件。
+/dist/
+
+# Finder 的本机目录显示信息不属于启动器源码。
+.DS_Store
